@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: palevioletred;
+            display: flex;
+            justify-self: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container{
+            background: white;
+            padding: 25px;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 30px cornflowerblue;
+        }
+        h1{
+            text-align: center;
+            margin: 20px;
+            color: blueviolet;
+        }
+        input{
+            width: 70px;
+            padding: 10px;
+            border: 1px lightgreen;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        button{
+            padding: 10px 15px;
+            background: yellowgreen;
+            color: beige;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover{
+            background: orange;
+        }
+        ul{
+            margin-top: 200px;
+            padding: 0;
+        }
+        li{
+            list-style: none;
+            background: blueviolet;
+            padding: 10px;
+            margin-top: 8px;
+            border-radius: 5px;
+            font-size: x-large;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>TO DO LIST</h1>
+    <input id="task"placeholder="enter task">
+    <button onclick="addtask()">add</button>
+    <ul id="list"></ul>
+    <script>
+    function addtask{
+        let text=document.getElementById("task").value;
+        if(text=="")return;
+        let li=document.getElementById("list").innerHTML=text;
+        document.getElementById("list").appendChild(li);
+        document.getElementById("task").value="";
+    }
+    </script>
+</body>
+</html>
